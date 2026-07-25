@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d1e37"/>
+      <stop offset="100%" stop-color="#14101a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="32" fill="url(#grad2)"/>
+  <rect x="80" y="80" width="1040" height="560" rx="24" fill="#22132b" opacity="0.95"/>
+  <rect x="120" y="140" width="400" height="46" rx="12" fill="#d79ab8"/>
+  <rect x="120" y="220" width="940" height="420" rx="22" fill="#2b1428"/>
+  <rect x="180" y="280" width="320" height="280" rx="20" fill="#3f263d"/>
+  <rect x="540" y="280" width="420" height="70" rx="16" fill="#e7b7cc" opacity="0.18"/>
+  <rect x="540" y="380" width="260" height="50" rx="16" fill="#e7b7cc" opacity="0.12"/>
+  <rect x="540" y="460" width="360" height="50" rx="16" fill="#e7b7cc" opacity="0.12"/>
+  <text x="120" y="120" fill="#f7f2f5" font-size="44" font-family="Arial" font-weight="700">JavaFX Contact Application</text>
+  <text x="120" y="700" fill="#e7dce3" font-size="28" font-family="Arial">Contact management with a clean Java GUI.</text>
+</svg>
