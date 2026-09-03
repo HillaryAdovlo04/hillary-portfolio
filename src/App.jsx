@@ -280,44 +280,12 @@ function App() {
   <div className="projects-grid">
     <article className="project-card reveal-card featured-project">
       <div className="project-image">
-        <img src="/screenshots/personal-finance-dashboard.svg" alt="MoneyMap screenshot" />
-        <span>Flagship Project</span>
-      </div>
-
-      <div className="project-content">
-        <p className="project-number">01</p>
-        <h3>MoneyMap — Full-stack fintech platform</h3>
-
-        <p className="project-description">
-          A full-stack financial management platform for tracking budgets, expenses,
-          savings goals, and debt. Built with a React frontend and a Java/Spring Boot backend,
-          deployed to AWS with PostgreSQL persistence.
-        </p>
-
-        <div className="technology-tags">
-          <span>React</span>
-          <span>TypeScript</span>
-          <span>Spring Boot</span>
-          <span>PostgreSQL</span>
-          <span>AWS</span>
-        </div>
-
-        <div className="project-links">
-          <a href="#" aria-label="MoneyMap case study">Case Study</a>
-          <a href="#" aria-label="MoneyMap live demo">Live Demo</a>
-          <a href="#" aria-label="MoneyMap GitHub">GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <article className="project-card reveal-card">
-      <div className="project-image">
         <img src="/screenshots/bank-tycoon.svg" alt="Bank Tycoon screenshot" />
         <span>Game</span>
       </div>
 
       <div className="project-content">
-        <p className="project-number">02</p>
+        <p className="project-number">01</p>
         <h3>Bank Tycoon — React management game</h3>
 
         <p className="project-description">
@@ -335,6 +303,33 @@ function App() {
 
         <div className="project-links">
           <a href="https://github.com/HillaryAdovlo04/Bank-Tycoon-bank" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
+        <img src="/screenshots/portfolio-website.svg" alt="Portfolio website screenshot" />
+        <span>Portfolio</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">02</p>
+        <h3>Portfolio Website — personal brand site</h3>
+
+        <p className="project-description">
+          A portfolio website built in React to present my experience, skills, and projects,
+          with a polished layout focused on readability and personal branding.
+        </p>
+
+        <div className="technology-tags">
+          <span>React</span>
+          <span>Vite</span>
+          <span>CSS</span>
+        </div>
+
+        <div className="project-links">
+          <a href="https://github.com/HillaryAdovlo04/hillary-portfolio" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>
     </article>
@@ -363,58 +358,6 @@ function App() {
 
         <div className="project-links">
           <a href="https://github.com/HillaryAdovlo04/Pizza-Ordering-System" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <article className="project-card reveal-card">
-      <div className="project-image">
-        <img src="/screenshots/portfolio-website.svg" alt="CampusConnect screenshot" />
-        <span>Build</span>
-      </div>
-
-      <div className="project-content">
-        <p className="project-number">04</p>
-        <h3>CampusConnect — Cloud/full-stack app</h3>
-
-        <p className="project-description">
-          A cloud-based platform to connect students with campus opportunities. Planned stack: React + Spring Boot + PostgreSQL + AWS.
-        </p>
-
-        <div className="technology-tags">
-          <span>React</span>
-          <span>Spring Boot</span>
-          <span>AWS</span>
-        </div>
-
-        <div className="project-links">
-          <span>Planned</span>
-        </div>
-      </div>
-    </article>
-
-    <article className="project-card reveal-card future-project">
-      <div className="project-image">
-        <img src="/screenshots/ai-feature.svg" alt="AI feature screenshot" />
-        <span>Build</span>
-      </div>
-
-      <div className="project-content">
-        <p className="project-number">04</p>
-        <h3>AI Financial Insights — API/ML feature</h3>
-
-        <p className="project-description">
-          Research and prototype an AI-driven insights feature that surfaces personalized financial tips and trends.
-        </p>
-
-        <div className="technology-tags">
-          <span>Python</span>
-          <span>APIs</span>
-          <span>ML</span>
-        </div>
-
-        <div className="project-links">
-          <span>Planning</span>
         </div>
       </div>
     </article>
