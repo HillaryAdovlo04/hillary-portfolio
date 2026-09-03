@@ -5,10 +5,8 @@ import {
   FaReact,
   FaPython,
   FaGitAlt,
-  FaGithub,
   FaHtml5,
   FaCss3Alt,
-  FaLinkedin,
   FaCheckCircle,
 } from "react-icons/fa";
 
@@ -16,10 +14,7 @@ import {
   SiJavascript,
   SiC,
   SiJunit5,
-  SiApachemaven,
 } from "react-icons/si";
-
-import { VscVscode } from "react-icons/vsc";
 function App() {
   useEffect(() => {
   const elements = document.querySelectorAll(".reveal, .reveal-card");
@@ -309,6 +304,35 @@ function App() {
 
     <article className="project-card reveal-card">
       <div className="project-image">
+        <img src="/screenshots/event-planner.svg" alt="Event Planner dashboard screenshot" />
+        <span>Full Stack</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">03</p>
+        <h3>Event Planner — personalized event management</h3>
+
+        <p className="project-description">
+          A full-stack event planning app for creating events, managing guests, sharing RSVP links,
+          and organizing schedules with a customizable calendar and theme system.
+        </p>
+
+        <div className="technology-tags">
+          <span>React</span>
+          <span>Vite</span>
+          <span>Zustand</span>
+          <span>Spring Boot</span>
+          <span>H2</span>
+        </div>
+
+        <div className="project-links">
+          <a href="https://github.com/HillaryAdovlo04/Event-planning" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
         <img src="/screenshots/portfolio-website.svg" alt="Portfolio website screenshot" />
         <span>Portfolio</span>
       </div>
@@ -341,7 +365,7 @@ function App() {
       </div>
 
       <div className="project-content">
-        <p className="project-number">03</p>
+        <p className="project-number">04</p>
         <h3>Pizza Rush — Java / OOP project</h3>
 
         <p className="project-description">
