@@ -62,14 +62,21 @@ function App() {
           <p className="intro">Hi, I’m Hillary.</p>
 
           <h1>
-            Hillary Adovlo — Software Engineer & Computer Science Student
+            Software Engineer building full-stack applications that solve real problems.
           </h1>
 
           <p className="hero-description">
-            I’m a Computer Science student at the University of Nebraska at
-            Omaha focused on building polished web apps and Java tools that
-            solve real-world problems for people.
+            Computer Science @ UNO · Software Engineering Concentration · FNBO Technology Intern · Graduating May 2027
           </p>
+
+          <div className="hero-tech-badges reveal-card" style={{ marginTop: 12 }}>
+            <span className="tech-badge">Java</span>
+            <span className="tech-badge">React</span>
+            <span className="tech-badge">AWS</span>
+            <span className="tech-badge">JavaScript</span>
+            <span className="tech-badge">Spring Boot</span>
+            <span className="tech-badge">PostgreSQL</span>
+          </div>
 
           <div className="hero-buttons reveal-card">
             <a className="primary-button" href="#projects" aria-label="View projects">
@@ -100,18 +107,17 @@ function App() {
           <div className="about-grid">
             <div className="about-card reveal-card main-about-card">
               <p>
-                I’m a Computer Science student at the University of Nebraska at
-                Omaha with a concentration in Software Engineering. I’m
-                interested in creating applications that are practical,
-                user-friendly, and meaningful.
+                I’m a full-stack engineer-in-training who enjoys building user-focused
+                applications, especially in fintech and cloud-backed services. I like
+                shipping product features, learning systems-level backend work, and
+                improving developer workflows.
               </p>
 
               <p>
-                Through my coursework and internship experience at FNBO, I’ve
-                gained experience working with software development,
-                problem-solving, collaboration, and user-focused design. I’m
-                always looking for new ways to strengthen my skills and grow as
-                a developer.
+                I’m focused on full-stack engineering, cloud development (AWS), and
+                building accessible, reliable products that solve real financial pain
+                points for users. Currently completing a technology internship at FNBO
+                and graduating May 2027.
               </p>
             </div>
 
@@ -135,8 +141,8 @@ function App() {
 
             <div className="about-card reveal-card detail-card">
               <span className="detail-number">04</span>
-              <h3>Location</h3>
-              <p>Omaha, Nebraska</p>
+              <h3>Graduation</h3>
+              <p>May 2027</p>
             </div>
           </div>
         </section>
@@ -163,42 +169,45 @@ function App() {
         </div>
 
         <p className="experience-description">
-          Designed and developed a Savings Goal Tracker feature for FNBO’s
-          banking application, helping customers create and track personalized
-          savings goals.
+          A multifaceted internship where I contributed to production development,
+          led an individual feature project, and collaborated on an intern
+          innovation project deployed to AWS.
+        </p>
+
+        <h4>Production Development</h4>
+        <p className="experience-description">
+          Contributed to development stories for FNBO's public website that were
+          reviewed and deployed to production. Worked with engineers on CI/CD
+          flows, story deployment, and monitoring for live features.
+        </p>
+
+        <h4>Individual Project — Savings Goal Tracker</h4>
+        <p className="experience-description">
+          Designed and developed an interactive Savings Goal Tracker that lets
+          customers create, manage, and monitor multiple savings goals. Built
+          UI components, progress calculations, and client-side validation.
+        </p>
+
+        <h4>Intern Innovation Project — Debt Consolidation Platform</h4>
+        <p className="experience-description">
+          Collaborated with an intern team to design and develop a debt
+          consolidation web experience. We built, hosted, and presented the
+          solution; the project used AWS for hosting and CI/CD pipelines.
         </p>
 
         <ul className="experience-details">
-          <li>
-            Built dynamic progress bars and percentage calculations that update
-            as savings increase.
-          </li>
-
-          <li>
-            Added support for multiple savings accounts and multiple savings
-            goals.
-          </li>
-
-          <li>
-            Created business logic that caps goal completion at 100%.
-          </li>
-
-          <li>
-            Used FNBO’s internal UI design system to create a consistent user
-            experience.
-          </li>
-
-          <li>
-            Collaborated with developers, mentors, and business stakeholders.
-          </li>
+          <li>Implemented feature work that reached production releases.</li>
+          <li>Built interactive UI and business logic for Savings Goal Tracker.</li>
+          <li>Worked on an intern team project hosted on AWS and presented to stakeholders.</li>
+          <li>Followed FNBO coding standards and collaborated with cross-functional teams.</li>
         </ul>
 
         <div className="technology-tags">
           <span>JavaScript</span>
           <span>React</span>
-          <span>UI Development</span>
-          <span>Agile</span>
-          <span>GitHub</span>
+          <span>AWS</span>
+          <span>CI/CD</span>
+          <span>Product Development</span>
         </div>
       </div>
     </article>
@@ -271,121 +280,141 @@ function App() {
   <div className="projects-grid">
     <article className="project-card reveal-card featured-project">
       <div className="project-image">
-        <img src="/screenshots/pizza-ordering-system.svg" alt="Pizza Ordering System screenshot" />
-        <span>Featured Project</span>
+        <img src="/screenshots/personal-finance-dashboard.svg" alt="MoneyMap screenshot" />
+        <span>Flagship Project</span>
       </div>
 
       <div className="project-content">
         <p className="project-number">01</p>
-        <h3>Pizza Ordering System</h3>
+        <h3>MoneyMap — Full-stack fintech platform</h3>
 
         <p className="project-description">
-          An object-oriented Java app that manages menu items, customer orders,
-          pricing, and pizza customization with reusable business logic.
+          A full-stack financial management platform for tracking budgets, expenses,
+          savings goals, and debt. Built with a React frontend and a Java/Spring Boot backend,
+          deployed to AWS with PostgreSQL persistence.
+        </p>
+
+        <div className="technology-tags">
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>Spring Boot</span>
+          <span>PostgreSQL</span>
+          <span>AWS</span>
+        </div>
+
+        <div className="project-links">
+          <a href="#" aria-label="MoneyMap case study">Case Study</a>
+          <a href="#" aria-label="MoneyMap live demo">Live Demo</a>
+          <a href="#" aria-label="MoneyMap GitHub">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
+        <img src="/screenshots/bank-tycoon.svg" alt="Bank Tycoon screenshot" />
+        <span>Game</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">02</p>
+        <h3>Bank Tycoon — React management game</h3>
+
+        <p className="project-description">
+          A browser-based bank management simulation where players build a bank brand,
+          respond to daily decisions, hire staff, decorate branches, and balance growth
+          with trust, security, and customer satisfaction.
+        </p>
+
+        <div className="technology-tags">
+          <span>React</span>
+          <span>Vite</span>
+          <span>JavaScript</span>
+          <span>Local Storage</span>
+        </div>
+
+        <div className="project-links">
+          <a href="https://github.com/HillaryAdovlo04/Bank-Tycoon-bank" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
+        <img src="/screenshots/pizza-ordering-system.svg" alt="Pizza Rush screenshot" />
+        <span>Upgrade</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">03</p>
+        <h3>Pizza Rush — Java / OOP project</h3>
+
+        <p className="project-description">
+          A Java-based interactive restaurant-management simulation showcasing object-oriented
+          design, unit testing, and application logic. Planning an upgrade to add gameplay
+          and UX polish.
         </p>
 
         <div className="technology-tags">
           <span>Java</span>
           <span>JUnit</span>
           <span>Maven</span>
-          <span>Object-Oriented Programming</span>
         </div>
 
         <div className="project-links">
-          <a href="https://github.com/HillaryAdovlo04/Pizza-Ordering-System" target="_blank" rel="noreferrer" aria-label="View Pizza Ordering System on GitHub">
-            GitHub
-          </a>
+          <a href="https://github.com/HillaryAdovlo04/Pizza-Ordering-System" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>
     </article>
 
     <article className="project-card reveal-card">
       <div className="project-image">
-        <img src="/screenshots/javafx-contact-application.svg" alt="JavaFX Contact Application screenshot" />
-        <span>Desktop Application</span>
+        <img src="/screenshots/portfolio-website.svg" alt="CampusConnect screenshot" />
+        <span>Build</span>
       </div>
 
       <div className="project-content">
-        <p className="project-number">02</p>
-        <h3>JavaFX Contact Application</h3>
+        <p className="project-number">04</p>
+        <h3>CampusConnect — Cloud/full-stack app</h3>
 
         <p className="project-description">
-          A JavaFX desktop app for entering, organizing, and displaying contact
-          details through an interactive GUI with search and filtering.
-        </p>
-
-        <div className="technology-tags">
-          <span>Java</span>
-          <span>JavaFX</span>
-          <span>Event Handling</span>
-          <span>GUI Development</span>
-        </div>
-
-        <div className="project-links">
-          <a href="https://github.com/HillaryAdovlo04/JavaFX-Contact-Application" target="_blank" rel="noreferrer" aria-label="View JavaFX Contact Application on GitHub">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <article className="project-card reveal-card">
-      <div className="project-image">
-        <img src="/screenshots/portfolio-website.svg" alt="Portfolio website screenshot" />
-        <span>Portfolio</span>
-      </div>
-
-      <div className="project-content">
-        <p className="project-number">03</p>
-        <h3>Portfolio Website</h3>
-
-        <p className="project-description">
-          A modern portfolio built with React and Vite to showcase projects,
-          experience, and a clear path to connect with recruiters.
+          A cloud-based platform to connect students with campus opportunities. Planned stack: React + Spring Boot + PostgreSQL + AWS.
         </p>
 
         <div className="technology-tags">
           <span>React</span>
-          <span>Vite</span>
-          <span>Responsive Design</span>
-          <span>Accessibility</span>
+          <span>Spring Boot</span>
+          <span>AWS</span>
         </div>
 
         <div className="project-links">
-          <a href="https://github.com/HillaryAdovlo04/hillary-portfolio" target="_blank" rel="noreferrer" aria-label="View portfolio website on GitHub">
-            GitHub
-          </a>
-          <a href="/" target="_blank" rel="noreferrer" aria-label="View portfolio live site">
-            Live Site
-          </a>
+          <span>Planned</span>
         </div>
       </div>
     </article>
 
     <article className="project-card reveal-card future-project">
       <div className="project-image">
-        <img src="/screenshots/personal-finance-dashboard.svg" alt="Personal Finance Dashboard concept screenshot" />
-        <span>Planning Phase</span>
+        <img src="/screenshots/ai-feature.svg" alt="AI feature screenshot" />
+        <span>Build</span>
       </div>
 
       <div className="project-content">
         <p className="project-number">04</p>
-        <h3>Personal Finance Dashboard</h3>
+        <h3>AI Financial Insights — API/ML feature</h3>
 
         <p className="project-description">
-          A planned full-stack dashboard for tracking budgets, expenses,
-          savings goals, and monthly financial progress.
+          Research and prototype an AI-driven insights feature that surfaces personalized financial tips and trends.
         </p>
 
         <div className="technology-tags">
-          <span>React</span>
-          <span>JavaScript</span>
-          <span>API Development</span>
-          <span>Data Visualization</span>
+          <span>Python</span>
+          <span>APIs</span>
+          <span>ML</span>
         </div>
 
         <div className="project-links">
-          <span>In Development</span>
+          <span>Planning</span>
         </div>
       </div>
     </article>
@@ -400,115 +429,51 @@ function App() {
   <div className="skills-grid">
     <article className="skill-card reveal-card">
       <p className="skill-number">01</p>
-      <h3>Programming Languages</h3>
+      <h3>Languages</h3>
 
       <div className="skill-list">
-        <div className="skill-pill">
-          <FaJava />
-          <span>Java</span>
-        </div>
-
-        <div className="skill-pill">
-          <SiJavascript />
-          <span>JavaScript</span>
-        </div>
-
-        <div className="skill-pill">
-          <FaPython />
-          <span>Python</span>
-        </div>
-
-        <div className="skill-pill">
-          <SiC />
-          <span>C</span>
-        </div>
+        <div className="skill-pill"><FaJava /><span>Java</span></div>
+        <div className="skill-pill"><SiJavascript /><span>JavaScript</span></div>
+        <div className="skill-pill"><FaPython /><span>Python</span></div>
+        <div className="skill-pill"><SiC /><span>C</span></div>
+        <div className="skill-pill"><span>TypeScript (learning)</span></div>
       </div>
     </article>
 
     <article className="skill-card reveal-card">
       <p className="skill-number">02</p>
-      <h3>Frontend Development</h3>
+      <h3>Frontend</h3>
 
       <div className="skill-list">
-        <div className="skill-pill">
-          <FaReact />
-          <span>React</span>
-        </div>
-
-        <div className="skill-pill">
-          <FaHtml5 />
-          <span>HTML</span>
-        </div>
-
-        <div className="skill-pill">
-          <FaCss3Alt />
-          <span>CSS</span>
-        </div>
-
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Responsive Design</span>
-        </div>
+        <div className="skill-pill"><FaReact /><span>React</span></div>
+        <div className="skill-pill"><FaHtml5 /><span>HTML</span></div>
+        <div className="skill-pill"><FaCss3Alt /><span>CSS</span></div>
+        <div className="skill-pill"><FaCheckCircle /><span>Responsive Design</span></div>
       </div>
     </article>
 
     <article className="skill-card reveal-card">
       <p className="skill-number">03</p>
-      <h3>Development Tools</h3>
+      <h3>Backend & Databases</h3>
 
       <div className="skill-list">
-        <div className="skill-pill">
-          <FaGitAlt />
-          <span>Git</span>
-        </div>
-
-        <div className="skill-pill">
-          <FaGithub />
-          <span>GitHub</span>
-        </div>
-
-        <div className="skill-pill">
-          <VscVscode />
-          <span>VS Code</span>
-        </div>
-
-        <div className="skill-pill">
-          <SiApachemaven />
-          <span>Maven</span>
-        </div>
-
-        <div className="skill-pill">
-          <SiJunit5 />
-          <span>JUnit</span>
-        </div>
+        <div className="skill-pill"><span>Spring Boot</span></div>
+        <div className="skill-pill"><span>REST APIs</span></div>
+        <div className="skill-pill"><span>PostgreSQL</span></div>
+        <div className="skill-pill"><span>SQL</span></div>
       </div>
     </article>
 
     <article className="skill-card reveal-card">
       <p className="skill-number">04</p>
-      <h3>Professional Strengths</h3>
+      <h3>Cloud, DevOps & Testing</h3>
 
       <div className="skill-list">
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Problem Solving</span>
-        </div>
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Communication</span>
-        </div>
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Teamwork</span>
-        </div>
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Leadership</span>
-        </div>
-        <div className="skill-pill">
-          <FaCheckCircle />
-          <span>Time Management</span>
-        </div>
+        <div className="skill-pill"><span>AWS</span></div>
+        <div className="skill-pill"><span>Docker</span></div>
+        <div className="skill-pill"><span>GitHub Actions</span></div>
+        <div className="skill-pill"><SiJunit5 /><span>JUnit</span></div>
+        <div className="skill-pill"><FaGitAlt /><span>Git</span></div>
       </div>
     </article>
   </div>
@@ -520,8 +485,7 @@ function App() {
     <h2>Let’s build something meaningful.</h2>
 
     <p className="contact-description">
-      I’m currently growing my experience in software engineering and open to
-      internships, early-career opportunities, and professional connections.
+      I’m currently seeking 2027 new-grad software engineering opportunities and am open to relocation.
     </p>
 
     <div className="contact-links">

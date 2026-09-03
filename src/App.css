@@ -151,6 +151,22 @@ a {
   line-height: 1.7;
 }
 
+.hero-tech-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.tech-badge {
+  background: rgba(215,154,184,0.14);
+  color: #f7f2f5;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
