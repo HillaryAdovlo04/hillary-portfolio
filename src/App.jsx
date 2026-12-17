@@ -57,20 +57,20 @@ function App() {
           <p className="intro">Hi, I’m Hillary.</p>
 
           <h1>
-            Software Engineer building full-stack applications that solve real problems.
+            Software Engineer passionate about building intelligent, intuitive, and impactful digital experiences.
           </h1>
 
           <p className="hero-description">
-            Computer Science @ UNO · Software Engineering Concentration · FNBO Technology Intern · Graduating May 2027
+            Computer Science at UNO · Artificial Intelligence concentration · FNBO Technology Intern · Expected December 2027
           </p>
 
           <div className="hero-tech-badges reveal-card" style={{ marginTop: 12 }}>
             <span className="tech-badge">Java</span>
             <span className="tech-badge">React</span>
-            <span className="tech-badge">AWS</span>
+            <span className="tech-badge">Python</span>
             <span className="tech-badge">JavaScript</span>
-            <span className="tech-badge">Spring Boot</span>
-            <span className="tech-badge">PostgreSQL</span>
+            <span className="tech-badge">Node.js</span>
+            <span className="tech-badge">SQLite</span>
           </div>
 
           <div className="hero-buttons reveal-card">
@@ -102,17 +102,15 @@ function App() {
           <div className="about-grid">
             <div className="about-card reveal-card main-about-card">
               <p>
-                I’m a full-stack engineer-in-training who enjoys building user-focused
-                applications, especially in fintech and cloud-backed services. I like
-                shipping product features, learning systems-level backend work, and
-                improving developer workflows.
+                I’m a computer science student and software engineer-in-training who enjoys building practical,
+                full-stack applications. My work spans React, Python, Java, REST APIs, databases, and
+                Agile software development, with a growing focus on artificial intelligence.
               </p>
 
               <p>
-                I’m focused on full-stack engineering, cloud development (AWS), and
-                building accessible, reliable products that solve real financial pain
-                points for users. Currently completing a technology internship at FNBO
-                and graduating May 2027.
+                I’m focused on full-stack engineering, artificial intelligence, and
+                building accessible, reliable products that solve real problems. Currently completing a technology internship at FNBO
+                and graduating in December 2027.
               </p>
             </div>
 
@@ -125,7 +123,7 @@ function App() {
             <div className="about-card reveal-card detail-card">
               <span className="detail-number">02</span>
               <h3>Focus</h3>
-              <p>Software Engineering</p>
+              <p>Software Engineering and AI concentration</p>
             </div>
 
             <div className="about-card reveal-card detail-card">
@@ -385,6 +383,64 @@ function App() {
         </div>
       </div>
     </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
+        <img src="/screenshots/placeback-screenshot.png" alt="PlaceBack screenshot" />
+        <span>App</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">04</p>
+        <h3>PlaceBack — physical object management</h3>
+
+        <p className="project-description">
+          An Agile team project for tracking physical objects and associated reminders. I led a
+          six-member team as Project Manager and Scrum Master while supporting backend integration,
+          REST API workflows, SQLite data access, and Vitest validation tests.
+        </p>
+
+        <div className="technology-tags">
+          <span>React</span>
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>SQLite</span>
+          <span>Vitest</span>
+        </div>
+
+        <div className="project-links">
+          <a href="https://github.com/HillaryAdovlo04/PlaceBack" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article className="project-card reveal-card">
+      <div className="project-image">
+        <img src="/screenshots/graph-coloring-screenshot.png" alt="Graph Coloring screenshot" />
+        <span>Algorithm</span>
+      </div>
+
+      <div className="project-content">
+        <p className="project-number">05</p>
+        <h3>Course Scheduling with Graph Coloring</h3>
+
+        <p className="project-description">
+          A Python graph algorithm project that models course conflicts with adjacency sets,
+          including shared-instructor conflicts. Implemented greedy coloring, DSatur, exact
+          backtracking, and automated validation for duplicate conflicts and edge cases.
+        </p>
+
+        <div className="technology-tags">
+          <span>Python</span>
+          <span>Graph Algorithms</span>
+          <span>Data Structures</span>
+        </div>
+
+        <div className="project-links">
+          <a href="https://github.com/HillaryAdovlo04/Graph-Coloring-Visualizer" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 <section className="skills-section reveal" id="skills">
@@ -424,9 +480,10 @@ function App() {
       <h3>Backend & Databases</h3>
 
       <div className="skill-list">
-        <div className="skill-pill"><span>Spring Boot</span></div>
+        <div className="skill-pill"><span>Node.js</span></div>
+        <div className="skill-pill"><span>Express.js</span></div>
         <div className="skill-pill"><span>REST APIs</span></div>
-        <div className="skill-pill"><span>PostgreSQL</span></div>
+        <div className="skill-pill"><span>SQLite</span></div>
         <div className="skill-pill"><span>SQL</span></div>
       </div>
     </article>
@@ -436,9 +493,9 @@ function App() {
       <h3>Cloud, DevOps & Testing</h3>
 
       <div className="skill-list">
-        <div className="skill-pill"><span>AWS</span></div>
-        <div className="skill-pill"><span>Docker</span></div>
-        <div className="skill-pill"><span>GitHub Actions</span></div>
+        <div className="skill-pill"><span>Vite</span></div>
+        <div className="skill-pill"><span>Vercel</span></div>
+        <div className="skill-pill"><span>Vitest</span></div>
         <div className="skill-pill"><SiJunit5 /><span>JUnit</span></div>
         <div className="skill-pill"><FaGitAlt /><span>Git</span></div>
       </div>
