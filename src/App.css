@@ -1271,3 +1271,24 @@ contact-description,
 .redesign-section {
   scroll-margin-top: 96px;
 }
+
+.contact-links .primary-button {
+  border: 1px solid #674653;
+  background: #674653;
+  color: #FFFFFF;
+}
+
+.contact-links .primary-button:hover {
+  border-color: #674653;
+  background: #674653;
+  color: #FFFFFF;
+}
+
+.contact-links .primary-button,
+.contact-links .primary-button:hover,
+.contact-links .primary-button:focus-visible {
+  border: 1px solid #DDD2D7;
+  background: #FFFFFF;
+  color: #25232A;
+  box-shadow: none;
+}
