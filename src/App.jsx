@@ -61,7 +61,7 @@ function App() {
           </h1>
 
           <p className="hero-description">
-            Computer Science at UNO · Artificial Intelligence concentration · FNBO Technology Intern · Expected December 2027
+            Computer Science at UNO
           </p>
 
           <div className="hero-tech-badges reveal-card" style={{ marginTop: 12 }}>
@@ -102,22 +102,24 @@ function App() {
           <div className="about-grid">
             <div className="about-card reveal-card main-about-card">
               <p>
-                I’m a computer science student and software engineer-in-training who enjoys building practical,
-                full-stack applications. My work spans React, Python, Java, REST APIs, databases, and
-                Agile software development, with a growing focus on artificial intelligence.
+                I'm a Computer Science student at the University of Nebraska at Omaha, specializing in Artificial Intelligence. 
+                I'm passionate about developing intuitive, reliable software and exploring how technology can improve everyday experiences. 
+                My experience includes full-stack development, backend integration, and Agile software development. 
+                Through my internship at FNBO and various software engineering projects, I've gained hands-on experience building applications, 
+                collaborating with development teams, and turning ideas into functional products.
               </p>
 
               <p>
-                I’m focused on full-stack engineering, artificial intelligence, and
-                building accessible, reliable products that solve real problems. Currently completing a technology internship at FNBO
-                and graduating in December 2027.
+                As I work toward graduating in December 2027, 
+                I'm continuing to expand my expertise in software engineering and artificial intelligence, 
+                with a particular interest in creating technology that is both innovative and accessible.
               </p>
             </div>
 
             <div className="about-card reveal-card detail-card">
               <span className="detail-number">01</span>
               <h3>Education</h3>
-              <p>Computer Science at UNO</p>
+              <p>Bachelor of Science in gitComputer Science at UNO</p>
             </div>
 
             <div className="about-card reveal-card detail-card">
