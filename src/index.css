@@ -8,8 +8,8 @@ body {
   min-width: 320px;
   min-height: 100vh;
   font-family: "DM Sans", sans-serif;
-  background: #fff8fb;
-  color: #4a3540;
+  background: #faf7f4;
+  color: #25232a;
 }
 #root {
   margin: 0;
@@ -18,6 +18,6 @@ body {
   min-height: 100%;
 }
 ::selection {
-  background: #f3bacf;
-  color: #4a3540;
+  background: #ebd8de;
+  color: #25232a;
 }
